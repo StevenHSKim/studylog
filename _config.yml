@@ -25,8 +25,8 @@ subtitle                 : # site tagline that appears below site title in masth
 name                     : "Steven Kim" # "Your Name"
 description              : "" # "An amazing website."
 url                      : "https://StevenHSKim.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
-repository               : "StevenHSKim/StevenHSKim.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+baseurl                  : "/studylog" # the subpath of your site, e.g. "/blog"
+repository               : "StevenHSKim/studylog" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : "/assets/img/crab-holding-fish.png" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
@@ -34,7 +34,7 @@ breadcrumbs              : # true, false (default)
 words_per_minute         : 200
 enable_copy_code_button  : # true, false (default)
 copyright                : "Steven Kim" # "copyright" name, defaults to site.title
-copyright_url            : # "copyright" URL, defaults to site.url
+copyright_url            : "https://stevenhskim.github.io/studylog/" # "copyright" URL, defaults to site.url
 comments:
   provider               : "utterances" # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "giscus", "custom"
   disqus:

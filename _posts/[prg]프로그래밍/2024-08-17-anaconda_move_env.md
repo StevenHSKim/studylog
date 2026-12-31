@@ -39,7 +39,7 @@ conda env export --no-builds | grep -v “prefix” > environment.yml
 ```zsh
 scp -P [포트 번호] [서버A username]@[서버A IP 주소]:[서버A에서 보낼 파일 경로] [서버B username]@[서버B IP 주소]:[서버B에서 받을 폴더 경로]
 ```
-\* 자세한 파일/폴더 전송 명령어 정보는 [여기](https://stevenhskim.github.io/prg-linux/linux_scp/) 참고
+\* 자세한 파일/폴더 전송 명령어 정보는 [여기](https://stevenhskim.github.io/studylog/prg-linux/linux_scp/) 참고
 
 
 ## 4. [서버 B] environment.yml의 name과 prefix 수정
